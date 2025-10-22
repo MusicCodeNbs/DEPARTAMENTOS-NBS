@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Departamentos Modernos - Venta y Renta</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Departamentos Modernos</h1>
+    <p>Renta y venta de departamentos en tu ciudad</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Departamentos</a>
+    <a href="#">Contáctanos</a>
+  </nav>
+
+  <section>
+    <h2>Lista de Departamentos</h2>
+
+    <div class="departamento">
+      <h3>Departamento en Polanco</h3>
+      <p>3 recámaras, 2 baños, balcón, gimnasio y seguridad 24/7.</p>
+      <button onclick="mostrarPrecio('Polanco')">Ver Precio</button>
+      <p id="precio-Polanco"></p>
+    </div>
+
+    <div class="departamento">
+      <h3>Departamento en Roma Norte</h3>
+      <p>2 recámaras, 1 baño, terraza, pet-friendly.</p>
+      <button onclick="mostrarPrecio('Roma')">Ver Precio</button>
+      <p id="precio-Roma"></p>
+    </div>
+  </section>
+
+  <section class="contacto">
+    <h2>Contáctanos</h2>
+    <p><strong>Nombre:</strong> Gerardo Ilizaliturri</p>
+    <p><strong>Dirección:</strong> Av. Reforma 123, CDMX</p>
+    <p><strong>Teléfono:</strong> +52 55 1234 5678</p>
+    <p><strong>Correo:</strong> josé.gonzález@inmuebles.com</p>
+    <p>
+      <strong>Redes Sociales:</strong><br>
+      <a href="https://facebook.com/juanperez" target="_blank">Facebook</a> |
+      <a href="https://instagram.com/juanperez" target="_blank">Instagram</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Departamentos Modernos | Todos los derechos reservados</p>
+
+    <div class="modificaciones">
+      <p><strong>Notas:</strong> Se modificaron las siguientes etiquetas:</p>
+      <ul>
+        <li><code>&lt;title&gt;</code> – Título de la página personalizado</li>
+        <li><code>&lt;h1&gt;</code> – Encabezado principal cambiado a "Departamentos Modernos"</li>
+        <li><code>&lt;p&gt;</code> – Parrafos personalizados con info real</li>
+        <li><code>&lt;button&gt;</code> – Botones para mostrar precio agregados con JS</li>
+        <li><code>&lt;footer&gt;</code> – Pie de página con información de derechos</li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
